@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/dc027589-rgb/DSA/tree/master/0018-4sum) |
 | [0036-valid-sudoku](https://github.com/dc027589-rgb/DSA/tree/master/0036-valid-sudoku) |
 | [0040-combination-sum-ii](https://github.com/dc027589-rgb/DSA/tree/master/0040-combination-sum-ii) |
+| [0041-first-missing-positive](https://github.com/dc027589-rgb/DSA/tree/master/0041-first-missing-positive) |
 | [0046-permutations](https://github.com/dc027589-rgb/DSA/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/dc027589-rgb/DSA/tree/master/0047-permutations-ii) |
 | [0053-maximum-subarray](https://github.com/dc027589-rgb/DSA/tree/master/0053-maximum-subarray) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/dc027589-rgb/DSA/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/dc027589-rgb/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0036-valid-sudoku](https://github.com/dc027589-rgb/DSA/tree/master/0036-valid-sudoku) |
+| [0041-first-missing-positive](https://github.com/dc027589-rgb/DSA/tree/master/0041-first-missing-positive) |
 | [0076-minimum-window-substring](https://github.com/dc027589-rgb/DSA/tree/master/0076-minimum-window-substring) |
 | [0387-first-unique-character-in-a-string](https://github.com/dc027589-rgb/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/dc027589-rgb/DSA/tree/master/0424-longest-repeating-character-replacement) |
